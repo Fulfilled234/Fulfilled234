@@ -1,6 +1,6 @@
 # Hi, I'm Olajide Michael 👋
 
-I'm a self-taught full-stack developer based in **Nigeria** 🇳🇬, building products for African users with a focus on low-friction, effortless UX.
+I'm a full-stack developer based in **Nigeria** 🇳🇬, building products for African users with a focus on low-friction, effortless UX.
 
 Currently deep in **B2B SaaS**, **AI integrations**, and **WhatsApp-based automation** for Nigerian SMEs.
 
