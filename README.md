@@ -1,12 +1,14 @@
-# Hi, I'm Olajide Michael 👋
+# Olajide Michael
 
-I'm a full-stack developer based in **Nigeria** 🇳🇬, building products for African users with a focus on low-friction, effortless UX.
+Full-stack developer based in Nigeria, building products for African users with a
+focus on low-friction, effortless UX.
 
-Currently deep in **B2B SaaS**, **AI integrations**, and **WhatsApp-based automation** for Nigerian SMEs.
+Currently focused on B2B SaaS, AI integrations, and WhatsApp-based automation for
+Nigerian SMEs.
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ![React](https://img.shields.io/badge/-React-20232A?style=flat&logo=react)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
@@ -21,43 +23,48 @@ Currently deep in **B2B SaaS**, **AI integrations**, and **WhatsApp-based automa
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🤖 [Retain AI](https://github.com/Fulfilled234)
-> WhatsApp-based AI customer win-back SaaS for Nigerian SMEs
+### [Retain AI](https://github.com/Fulfilled234/Reta-n)
+WhatsApp-based AI customer win-back system for Nigerian SMEs.
 
-Built for small businesses that lose customers to inactivity. Retain AI automatically detects churning customers and sends personalized re-engagement messages via WhatsApp — powered by Google Gemini AI.
+Built for small businesses that lose customers to inactivity. Automatically detects
+churning customers and sends personalized re-engagement messages via WhatsApp,
+powered by Google Gemini AI.
 
 `Node.js` `Express` `Supabase` `WhatsApp Cloud API` `Gemini AI` `Vercel Cron`
 
----
+### [ApexEduNexus](https://apex-edu-nexus.vercel.app)
+Full-stack academic management platform.
 
-### 🎓 [ApexEduNexus](https://apex-edu-nexus.vercel.app)
-> Full-stack academic management platform
-
-A comprehensive academic tool with AI-powered quiz generation from PDFs, student management, and more. Built mobile-first for African students.
+A comprehensive academic tool with AI-powered quiz generation, deadline tracking,
+CGPA calculation, and streak-based productivity features. Built mobile-first for
+African students.
 
 `React` `Node.js` `Supabase` `Google Gemini AI` `Vercel`
 
+### [Pass & Verification System](https://github.com/Fulfilled234/Pass-Verification-System)
+Full-stack check-in and verification system with race-safe redemption logic.
+
+`Node.js` `Express` `Next.js` `PostgreSQL`
+
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 ![Olajide Michael's GitHub stats](https://github-readme-stats.vercel.app/api?username=Fulfilled234&show_icons=true&theme=dark&hide_border=true)
 
 ---
 
-## 🌍 What I'm Building For
+## What I'm Building For
 
-I build with the **African user in mind** — mobile-first, low-data-friendly, and practical for real everyday problems. No unnecessary complexity. Just products that work.
-
----
-
-## 📬 Get in Touch
-
-- 💼 Open to **freelance projects** and **collaborations**
-- 📧 Reach me via GitHub Issues or Discussions
+I build with the African user in mind — mobile-first, low-data-friendly, and
+practical for real everyday problems. No unnecessary complexity, just products
+that work.
 
 ---
 
-*"Build things that actually solve problems."*
+## Get in Touch
+
+- Open to freelance projects and collaborations
+- Reach me via GitHub Issues or Discussions
